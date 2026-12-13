@@ -43,7 +43,7 @@
 
 遇到问题时
   游玩中若发现异常，按 F12 会在日志中打上时间标记。
-  在“选项－用于报告故障的日志”中可压缩本次会话的日志。
+  在“选项－故障报告日志”中可压缩本次会话的日志。
   请把该 ZIP 发给我们，并说明你当时在做什么：
     https://github.com/hxebolax/OmniGenesis/issues
     或通过 Mastodon：https://comunidad.nvda.es/@HXeBoLaX

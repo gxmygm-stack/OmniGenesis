@@ -59,7 +59,7 @@
 		"ley": "法律",
 		"crisis": "危机",
 		"anomalía": "异常现象",
-		"escenario": "剧本",
+		"escenario": "场景（开局设定）",
 		"tutorial": "教程",
 		"partida guardada": "存档",
 		"guardar": "保存",
@@ -101,12 +101,15 @@
 		"mod": "模组",
 		"editor": "编辑器",
 		"supermod": "超级模组",
-		"crónica": "编年史"
+		"Horizontes: la gran expansión": "地平线：大扩张",
+		"Leyes de ejemplo": "示例法律",
+		"Los pueblos del delta": "三角洲村庄",
+		"Motor de voz neuronal (Phonon)": "神经语音引擎（Phonon）"
 	},
 	"teclas": {
 		"Intro": "回车",
 		"Mayús": "Shift",
-		 "Tabulador": "Tab",
+		"Tabulador": "Tab",
 		"Re Pág / Av Pág": "Page Up / Page Down",
 		"Supr": "Delete",
 		"Inicio / Fin": "Home / End",
